@@ -31,7 +31,7 @@ I'm enthusiastic about collaborating on innovative projects. If you have ideas o
 Happy coding! 🚀
 
 
-![](https://github-profile-trophy.vercel.app/?username=jeayuun&theme=rose_pine&column=7)<br/>
-<br>[![](https://visitcount.itsvg.in/api?id=jeayuun&icon=0&color=6)](https://visitcount.itsvg.in)
+![](https://github-profile-trophy.vercel.app/?username=jedidiahvillegas&theme=rose_pine&column=7)<br/>
+<br>[![](https://visitcount.itsvg.in/api?id=jedidiahvillegas&icon=0&color=6)](https://visitcount.itsvg.in)
 
-![My Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jeayuun&theme=rose_pine&hide_border=true)
+![My Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=jedidiahvillegas&theme=rose_pine&hide_border=true)
